@@ -1,0 +1,16 @@
+# 运行时生成
+配置.json
+控制台日志.txt
+仓库/
+_服务/
+站点/
+__pycache__/
+
+# Python
+*.py[cod]
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
